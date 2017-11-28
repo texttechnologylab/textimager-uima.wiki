@@ -1,4 +1,8 @@
-### Tool Zemberek-NLP (https://github.com/ahmetaa/zemberek-nlp)
+### Tool Zemberek-NLP 
+**Source**: https://github.com/ahmetaa/zemberek-nlp
+
+**UIMA**: https://github.com/texttechnologylab/textimager-uima
+
 Available Annotator:
 * TokenizerDefault
 * TokenizerAll
@@ -10,11 +14,16 @@ Available Annotator:
 * Spellchecker
 * Disambiguator
 
+
 License [Apache License] (https://github.com/ahmetaa/zemberek-nlp/blob/master/LICENSE)
 
 ***
 
-### Tool Polyglot (http://polyglot.readthedocs.io/en/latest/index.html)
+### Tool Polyglot 
+**Source**: http://polyglot.readthedocs.io/en/latest/index.html
+
+**UIMA**: https://github.com/texttechnologylab/textimager-uima
+
 Available Annotator:
 * Tokenization (165 Languages)
 * Language detection (196 Languages)
@@ -29,14 +38,24 @@ License [GPLv3] (http://polyglot.readthedocs.io/en/latest/)
 
 ***
 
-### Resha-Turkish-Stemmer (https://github.com/hrzafer/resha-turkish-stemmer)
+### Resha-Turkish-Stemmer 
+**Source**: https://github.com/hrzafer/resha-turkish-stemmer
+
+**UIMA**: https://github.com/texttechnologylab/textimager-uima
+
+Available Annotator:
 * Stemmer
 
 License [MIT License] (https://github.com/hrzafer/resha-turkish-stemmer/blob/master/LICENSE)
 
 ***
 
-### Turkish-Deasciifier (https://github.com/ahmetb/turkish-deasciifier-java)
+### Turkish-Deasciifier 
+**Source**: https://github.com/ahmetb/turkish-deasciifier-java
+
+**UIMA**: https://github.com/texttechnologylab/textimager-uima
+
+Available Annotator:
 * Deasciifier
 
 License [Apache License] (https://github.com/ahmetb/turkish-deasciifier-java/blob/master/LICENSE)
@@ -90,4 +109,7 @@ Requires Python and NLTK
 
 ***
 
-### Snowball(http://snowball.tartarus.org/algorithms/turkish/stemmer.html)
+### Snowball (http://snowball.tartarus.org/algorithms/turkish/stemmer.html)
+
+**UIMA** https://github.com/dkpro/dkpro-core/tree/master/dkpro-core-snowball-asl
+
