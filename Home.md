@@ -1,1 +1,1 @@
-Welcome to the textimager-uima wiki!
+Welcome to the textimager-uima [[wiki]]!
