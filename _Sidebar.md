@@ -3,5 +3,7 @@
 
 [[Romanian]]
 
+[[Spanish]]
+
 [[Turkish]]
 
