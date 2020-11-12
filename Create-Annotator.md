@@ -71,21 +71,19 @@ A unit test should be written for each annotator. Create a test class in the src
     import org.junit.Test;
 ```
 
-<pre>
-
-
+The following shows a test method to test the output of a tokenizer.:
+```Java
     @Test
     public void TokenizerDE() throws UIMAException{
-    JCas cas = JCasFactory.createText("Das ist ein guter Test.", "de");
+        JCas cas = JCasFactory.createText("Das ist ein guter Test.", "de");
     
-    AggregateBuilder builder = new AggregateBuilder();
-    builder.add(createEngineDescription(
-    OpenerProjectTokenizer.class));
-    SimplePipeline.runPipeline(cas,builder.createAggregate());
+        AggregateBuilder builder = new AggregateBuilder();
+        builder.add(createEngineDescription(OpenerProjectTokenizer.class));
+        SimplePipeline.runPipeline(cas,builder.createAggregate());
     
-    AssertAnnotations.assertToken(
-    new String[]{"Das", "ist", "ein", "guter", "Test","."},
-    JCasUtil.select(cas, Token.class));
-    
+        AssertAnnotations.assertToken(
+            new String[]{"Das", "ist", "ein", "guter", "Test","."},
+            JCasUtil.select(cas, Token.class)
+        );    
     }
-</pre>
+```
